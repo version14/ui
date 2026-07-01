@@ -1,5 +1,7 @@
 import { css, cx } from "@styled-system/css";
-import { CornerDownLeftSharp, Search, SortVertical } from "pixelarticons/react";
+import { CornerDownLeftSharp } from "pixelarticons/react/CornerDownLeftSharp.js";
+import { Search } from "pixelarticons/react/Search.js";
+import { SortVertical } from "pixelarticons/react/SortVertical.js";
 import { type KeyboardEvent, useCallback, useEffect, useRef, useState } from "react";
 
 const backdropCss = css({

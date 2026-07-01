@@ -71,6 +71,14 @@ export default defineConfig({
 });
 ```
 
+Every component also has its own subpath, so you can import just what you need instead of going through the main barrel:
+
+```ts
+import { Button } from "@version14/ui/button";
+```
+
+This is the smaller option for both JS and TypeScript — `Typography`, for example, carries a much larger declaration file than the rest of the library since it exposes PandaCSS's full CSS-prop passthrough, and importing `@version14/ui/button` never pays for that cost. `import { Button } from "@version14/ui"` still works and is unaffected.
+
 For local component development:
 
 ```bash

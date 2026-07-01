@@ -1,6 +1,6 @@
 import { Toast as ArkToast, Toaster as ArkToaster, createToaster } from "@ark-ui/react";
 import { cx, sva } from "@styled-system/css";
-import { Close } from "pixelarticons/react/Close";
+import { Close } from "pixelarticons/react/Close.js";
 
 export { createToaster };
 
